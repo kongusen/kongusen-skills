@@ -1,0 +1,20 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: OBJ-001
+#   name: ""
+#   definition: ""
+#   type: entity
+#   identity: ""
+#   attributes: []
+#   lifecycle:
+#     has_lifecycle: false
+#     states: []
+#   responsibility: ""
+#   boundary: ""
+#   positive_example: ""
+#   counterexample: ""
+#   evidence_ids: []
+#   verification_status: hypothesized
+#   notes: ""

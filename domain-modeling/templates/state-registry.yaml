@@ -1,0 +1,15 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: TRN-001
+#   object: OBJ-001
+#   from_state: ""
+#   action: ACT-001
+#   guard: ""
+#   to_state: ""
+#   effect: ""
+#   event: ""
+#   failure_state: ""
+#   evidence_ids: []
+#   verification_status: hypothesized

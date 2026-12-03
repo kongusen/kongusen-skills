@@ -1,0 +1,19 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: REL-001
+#   source_object: OBJ-001
+#   target_object: OBJ-002
+#   type: references
+#   direction: source_to_target
+#   cardinality:
+#     source: one
+#     target: many
+#   establishment_condition: ""
+#   termination_condition: ""
+#   temporal_constraint: ""
+#   ownership_or_dependency: ""
+#   evidence_ids: []
+#   verification_status: hypothesized
+#   notes: ""

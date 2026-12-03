@@ -1,0 +1,15 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: CEX-001
+#   target_ids: [OBJ-001]
+#   type: boundary
+#   scenario: ""
+#   expected_behavior: ""
+#   model_prediction: ""
+#   contradiction: ""
+#   affected_assumption: ""
+#   proposed_revision: ""
+#   evidence_ids: []
+#   verification_status: hypothesized

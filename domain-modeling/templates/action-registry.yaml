@@ -1,0 +1,21 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: ACT-001
+#   name: ""
+#   actor: ""
+#   target_object_ids: []
+#   input: []
+#   authorization: ""
+#   preconditions: []
+#   execution_semantics: ""
+#   postconditions: []
+#   state_changes: []
+#   emitted_events: []
+#   side_effects: []
+#   failure_conditions: []
+#   compensation: ""
+#   idempotency: ""
+#   evidence_ids: []
+#   verification_status: hypothesized

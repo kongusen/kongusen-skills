@@ -1,0 +1,14 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: EVD-001
+#   source_type: document
+#   source: ""
+#   locator: ""
+#   observed_claim: ""
+#   supports_ids: []
+#   contradicts_ids: []
+#   collected_at: ""
+#   verification_status: supported
+#   notes: ""

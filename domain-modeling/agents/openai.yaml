@@ -1,0 +1,6 @@
+interface:
+  display_name: "Domain Modeling"
+  short_description: "Build evidence-calibrated domain models"
+  default_prompt: "Use $domain-modeling to build a testable domain model with objects, relationships, actions, states, counterexamples, and evidence gaps."
+policy:
+  allow_implicit_invocation: true

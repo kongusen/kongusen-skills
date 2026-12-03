@@ -1,0 +1,13 @@
+schema_version: 1
+domain: ""
+records: []
+# Record shape:
+# - id: INV-001
+#   statement: ""
+#   scope: ""
+#   rule_type: invariant
+#   condition: ""
+#   exceptions: []
+#   violation_example: ""
+#   evidence_ids: []
+#   verification_status: hypothesized
